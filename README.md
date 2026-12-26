@@ -35,6 +35,28 @@ The gap also shows up among the 21 people who had both kinds of day (13.1 hours 
 
 ![Average steps by weekday and hour](images/03_busiest_hours.png)
 
+### No two people move the same
+
+Average daily steps ranged from about 1,900 to 17,000. That's why I recommend personal goals instead of one target for everyone.
+
+![Average daily steps for each person, coloured by step group](images/02_steps_per_person.png)
+
+### More steps usually mean more calories, but not always
+
+The link is moderate (r = 0.56). The wide spread is a reminder that height, weight, age and sex also matter, and the data doesn't include those for everyone.
+
+![Scatter plot of daily steps and calories with a trend line](images/04_steps_and_calories.png)
+
+### Sleep, when people record it
+
+On 45% of recorded days, people slept for less than 7 hours. This says nothing about the 11 people who never recorded sleep.
+
+![Histogram of hours asleep](images/06_sleep_hours.png)
+
+### Which features people use
+
+![Number of people who used steps, sleep, heart rate and weight tracking](images/01_feature_use.png)
+
 ## Recommendations for Leaf
 
 1. **Promote it for day and night.** Leaf can be worn as a bracelet, necklace or clip, so show how easy it is to wear to bed.
